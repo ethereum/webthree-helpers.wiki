@@ -1,1 +1,0 @@
-[Building cpp ethereum](Building-CPP-ethereum-without-the-umbrella-project)

@@ -1,0 +1,1 @@
+A guide to [building](Building-CPP-ethereum-without-the-umbrella-project) cpp ethereum projects without the umbrella project.
