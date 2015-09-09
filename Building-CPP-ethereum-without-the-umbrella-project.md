@@ -30,7 +30,7 @@ Some more advanced options allow for:
 
 - `--branch NAME`: Set a branch to fetch/clone. Default is develop.
 - `--origin NAME`: If working with your personal fork, and an upstream (which should be ethereum) then with this option you can set the remote name for your personal fork. If `--no-push` is not given any changes taken from the upstream will be pushed back to update your origin.
-- `upstream NAME`: As stated above this should be the name of the remote of the upstream, the ethereum repo. If you simply want to clone repos from scratch, set this to origin.
+- `--upstream NAME`: As stated above this should be the name of the remote of the upstream, the ethereum repo. If you simply want to clone repos from scratch, set this to origin.
 - `--no-push`: If this argument is given changes from the upstream will not be pushed back to the origin
 - `--use-ssh`: If given and if you are cloning repos from scratch the ssh URL will be used instead of the HTTPS
 - `--shallow-fetch`: If given all repos will be fetched with --depth=1
