@@ -1,1 +1,1 @@
-Welcome to the webthree-helpers wiki!
+[Building cpp ethereum](Building-CPP-ethereum-without-the-umbrella-project)
